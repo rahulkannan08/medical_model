@@ -1,0 +1,80 @@
+# VitaLink - Medical IoT ML Pipeline
+# Python/ML .gitignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for git)
+data/raw/
+data/processed/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Model files (too large for git)
+models/checkpoints/
+models/tflite/*.tflite
+models/tflite/*.keras
+*.tflite
+*.keras
+*.pb
+*.onnx
+
+# Keep the directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/emg/.gitkeep
+!data/processed/wifi/.gitkeep
+!models/checkpoints/.gitkeep
+!models/tflite/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Kaggle
+kaggle.json
+
+# Reports (optional - uncomment to exclude)
+# reports/*.json
